@@ -1,5 +1,7 @@
 # Santhosh Prabhu R
 
+[View the live portfolio](https://santhoshprabhu.me/midnight-orbit/)
+
 A personal portfolio covering my computer science studies, AWS community work, internships, projects and certifications.
 
 The site uses HTML, CSS, JavaScript and the Canvas API. The animated orbits respond to pointer movement and the optional instrumental track. The motion control and background music work independently.
@@ -18,4 +20,4 @@ Visit [localhost](http://localhost:8000/). No build or dependency installation i
 
 - Update the content in `index.html`, the layout in `orbit.css` and interactions in `orbit.js`.
 - Keep the media, résumé and font license in `assets/`.
-- For GitHub Pages, use **Deploy from a branch**, **main**, **/(root)**. All asset paths are relative to the project.
+- GitHub Pages serves the root of the `gh-pages` branch. After testing changes on `main`, run `git push origin main:gh-pages` to publish them.
